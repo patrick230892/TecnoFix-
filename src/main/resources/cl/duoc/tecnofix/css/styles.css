@@ -1,0 +1,43 @@
+.root-pane {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: #f4f6f9;
+}
+
+.title-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+}
+
+.section-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #334155;
+}
+
+.btn-primary {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.btn-danger {
+    -fx-background-color: #dc2626;
+    -fx-text-fill: white;
+}
+
+.estado-ingresado {
+    -fx-background-color: #dbeafe;
+}
+
+.estado-diagnostico {
+    -fx-background-color: #fef9c3;
+}
+
+.estado-reparacion {
+    -fx-background-color: #ffedd5;
+}
+
+.estado-listo {
+    -fx-background-color: #dcfce7;
+}

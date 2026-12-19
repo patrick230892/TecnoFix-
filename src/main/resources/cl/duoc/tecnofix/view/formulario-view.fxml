@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.duoc.tecnofix.controller.FormularioController" spacing="12" prefWidth="460">
+    <padding><Insets top="18" right="18" bottom="18" left="18"/></padding>
+
+    <Label text="Datos del Dispositivo" styleClass="section-label"/>
+    <GridPane hgap="10" vgap="8">
+        <Label text="Código:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCodigo" promptText="Ej: NB-1003" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Tipo:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbTipo" maxWidth="Infinity" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Marca:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtMarca" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Modelo:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtModelo" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Falla:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtFalla" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="Estado:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbEstado" maxWidth="Infinity" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+        <Label text="Costo estimado:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCosto" promptText="Ej: 30000" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+        <Label text="Detalle extra:" GridPane.rowIndex="7" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtDetalleExtra" promptText="Ej: Incluye cargador" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <Separator/>
+    <Label text="Datos del Cliente" styleClass="section-label"/>
+    <GridPane hgap="10" vgap="8">
+        <Label text="RUT:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtRutCliente" promptText="11.111.111-1" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Nombre:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtNombreCliente" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Teléfono:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtTelefonoCliente" promptText="+56912345678" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Correo:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCorreoCliente" promptText="cliente@correo.cl" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Cancelar" onAction="#onCancelar"/>
+        <Button text="Guardar" onAction="#onGuardar" styleClass="btn-primary"/>
+    </HBox>
+</VBox>

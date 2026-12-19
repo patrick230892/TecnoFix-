@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.tecnofix.controller.MainController" styleClass="root-pane">
+    <top>
+        <VBox spacing="10" styleClass="header-box">
+            <padding><Insets top="15" right="15" bottom="10" left="15"/></padding>
+            <Label text="TecnoFix - Control de Dispositivos" styleClass="title-label"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <TextField fx:id="txtBuscar" promptText="Buscar por código, marca, modelo o RUT..." HBox.hgrow="ALWAYS"/>
+                <ComboBox fx:id="cmbFiltroEstado" prefWidth="170"/>
+                <Button text="Nuevo" onAction="#onNuevo" styleClass="btn-primary"/>
+                <Button text="Editar" onAction="#onEditar"/>
+                <Button text="Eliminar" onAction="#onEliminar" styleClass="btn-danger"/>
+                <Button text="Diagnóstico" onAction="#onVerDiagnostico"/>
+                <Button text="Actualizar" onAction="#onActualizar"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tablaDispositivos">
+            <columns>
+                <TableColumn fx:id="colCodigo" text="Código" prefWidth="90"/>
+                <TableColumn fx:id="colTipo" text="Tipo" prefWidth="105"/>
+                <TableColumn fx:id="colMarca" text="Marca" prefWidth="100"/>
+                <TableColumn fx:id="colModelo" text="Modelo" prefWidth="130"/>
+                <TableColumn fx:id="colFalla" text="Falla" prefWidth="210"/>
+                <TableColumn fx:id="colEstado" text="Estado" prefWidth="130"/>
+                <TableColumn fx:id="colCosto" text="Costo ($)" prefWidth="90"/>
+                <TableColumn fx:id="colRutCliente" text="RUT Cliente" prefWidth="115"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox styleClass="footer-box">
+            <padding><Insets top="8" right="15" bottom="8" left="15"/></padding>
+            <Label fx:id="lblResumen" text="Total equipos mostrados: 0"/>
+        </HBox>
+    </bottom>
+</BorderPane>
